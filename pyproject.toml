@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0", "setuptools>=61.0"]
+build-backend = "maturin"
+
+[project]
+name = "doccomb"
+version = "0.1.0"
+description = "A semantic document graph library for Python"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.maturin]
+module-name = "doccomb"
+bindings = "pyo3"
+strip = true
+manylinux = "off"
